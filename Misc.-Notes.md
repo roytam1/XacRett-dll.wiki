@@ -6,7 +6,7 @@ https://web.archive.org/web/20241217154422/http://hp.vector.co.jp/authors/VA0306
 
 downstream of XacRett.dll (not widely public) (Entry "2008/11/09 09:15:20")
 https://megalodon.jp/2009-0305-0123-43/moviefile.jp/~xsloader/wfb1234/index.php?begin::entry=1&end::entry=1000&num=1000&view_c=Blog::LatestEntry.html
-| Functions \ Version | XacRett-Original | XacRett.dll | XacRettH(non public binary for now)    | Our XacRett.dll  |
+| Functions\Version | XacRett-Original | XacRett.dll | XacRettH(non public binary for now)    | Our XacRett.dll  |
 |--------------------------|------------------|-------------|-------------------------|---|
 | Basic functions                     | o                | o           | o                       | o  |
 | Zip::Deflate64           | o                | o           | -                       | o  |
