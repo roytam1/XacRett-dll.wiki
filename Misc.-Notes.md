@@ -28,3 +28,9 @@ https://megalodon.jp/2009-0305-0123-43/moviefile.jp/~xsloader/wfb1234/index.php?
 | Sqx::SQX1                | -                | o           | (o)(can't find format info, source code lost --;) | o  |
 | Sqx::SQX2/Ace::acev2     | -                | -           | -                       | o  |
 | tar.lzma                 | -                | -           | -                       | o  |
+| DGCA                 | -                | -           | -                       | o  |
+| ASD (0.2.0)                 | -                | -           | -                       | o  |
+| ALZ (8.0)                 | -                | -           | -                       | o  |
+| EGG                 | -                | -           | -                       | o  |
+| JAM (Aug/96)                 | -                | -           | -                       | o  |
+
