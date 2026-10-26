@@ -8,7 +8,7 @@ downstream of XacRett.dll (not widely public) (Entry "2008/11/09 09:15:20")
 https://megalodon.jp/2009-0305-0123-43/moviefile.jp/~xsloader/wfb1234/index.php?begin::entry=1&end::entry=1000&num=1000&view_c=Blog::LatestEntry.html
 | Version                        | XacRett-Original | XacRett.dll | XacRettH(non public binary for now)    | Our XacRett.dll  |
 |--------------------------|------------------|-------------|-------------------------|---|
-| Basi functions                     | o                | o           | o                       | o  |
+| Basic functions                     | o                | o           | o                       | o  |
 | Zip::Deflate64           | o                | o           | -                       | o  |
 | Zip::BZip2               | -                | o           | -                       | o  |
 | Zip::DCLImplode/PPMd(i1) | -                | o           | o                       | o  |
