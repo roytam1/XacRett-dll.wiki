@@ -17,7 +17,7 @@ https://megalodon.jp/2009-0305-0123-43/moviefile.jp/~xsloader/wfb1234/index.php?
 | Zip-AES(WinZip/PKZip)    | -                | -           | -                       | o  |
 | Zip-Zip64/Zip8           | -                | -           | -                       | (Partial)  |
 | Rar::rarv3               | -                | o           | o                       |  o |
-| Belonのヘッダ判定              | -                | -           | o                       | o  |
+| Belon (header check)              | -                | -           | o                       | o  |
 | Lzh(Pma)::-lhx-/-pm2-    | -                | -           | o                       | o (via lhasa)  |
 | Lzh::-lx1-               | -                | -           | -                       | - (no target unlha32.dll version available)  |
 | 7z                       | -                | -           | (o)(source code lost --;)           | o  |
