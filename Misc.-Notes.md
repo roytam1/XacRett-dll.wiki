@@ -24,7 +24,7 @@ https://megalodon.jp/2009-0305-0123-43/moviefile.jp/~xsloader/wfb1234/index.php?
 | BriefLZ                  | -                | o           | o                       | o  |
 | Jcalg1                   | -                | o           | o                       | o  |
 | aPLib                    | -                | o           | o                       | o  |
-| iso/alz/lzx/Neo_Ask      | -                | o           | -                       | o  |
+| iso/alz/lzx/Neo_Ask      | -                | o           | -                       | o (Neo_Ask prasing / unpacking hardened, but no actual archive for testing)  |
 | Sqx::SQX1                | -                | o           | (o)(can't find format info, source code lost --;) | o  |
 | Sqx::SQX2/Ace::acev2     | -                | -           | -                       | o  |
 | tar.lzma                 | -                | -           | -                       | o  |
